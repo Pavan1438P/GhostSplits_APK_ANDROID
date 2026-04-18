@@ -1,0 +1,61 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:textAlignment="center"
+    android:background="#5E6472"
+    android:padding="30dp">
+
+    <ImageView
+        android:id="@+id/appLogo"
+        android:layout_width="320dp"
+        android:layout_height="214dp"
+        android:layout_gravity="center"
+        android:contentDescription="App Logo"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:text="Welcome to GhostSplits"
+        android:textAlignment="center"
+        android:textColor="#FAF3DD"
+        android:textSize="40sp"
+        android:gravity="center"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="I am here to maintain your expenses records and help to split among yourselves"
+        android:textSize="20sp"
+        android:layout_marginTop="10dp"
+        android:textColor="#EAF3E0"/>
+
+    <Button
+        android:id="@+id/btnCreateGroup"
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#4CAF50"
+        android:text="Create Group"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="NO LOGIN required, come use and go"
+        android:textSize="12sp"
+        android:textColor="#FAF3DD"/>
+    <TextView
+        android:id="@+id/tvWebsite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Visit our website : www.ghostsplits.com"
+        android:textColor="#fff"
+        android:textSize="16sp"
+        android:layout_marginTop="20dp"
+        />
+</LinearLayout>

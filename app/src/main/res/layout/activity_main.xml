@@ -1,0 +1,118 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#5E6472">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_marginTop="0dp">
+
+        <ImageView
+            android:id="@+id/appLogo"
+            android:layout_width="320dp"
+            android:layout_height="214dp"
+            android:layout_gravity="center"
+            android:contentDescription="App Logo"
+            android:src="@drawable/logo" />
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share Link"
+            android:backgroundTint="#F6F1D1"
+            android:textColor="#000"/>
+
+        <!-- Paid By -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Paid By"
+            android:textStyle="bold"
+            android:textColor="#FAF3DD"
+            android:layout_marginTop="10dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerMembers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FAF3DD"/>
+
+        <!-- Amount -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Amount"
+            android:textStyle="bold"
+
+            android:layout_marginTop="10dp"
+            android:textColor="#FAF3DD"/>
+
+        <EditText
+            android:id="@+id/etAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter amount"
+            android:inputType="numberDecimal"
+            android:textColor="#FAF3DD"/>
+
+        <!-- On Whom -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="On Whom"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:textColor="#FAF3DD"/>
+
+        <Button
+            android:id="@+id/btnSelectMembers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Members"
+            android:backgroundTint="#F6F1D1"/>
+
+        <TextView
+            android:id="@+id/tvSelectedMembers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No members selected"
+            android:layout_marginBottom="16dp"
+            android:textColor="#FAF3DD"
+            android:textStyle="bold"
+            />
+
+        <EditText
+            android:id="@+id/etDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description"
+            android:textColor="#FAF3DD"/>
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Make Transaction"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnSee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="See Transactions"
+            android:backgroundTint="#F6F1D1"/>
+
+        <Button
+            android:id="@+id/btnEnd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="End Journey"
+            android:backgroundTint="#FF5C5C"/>
+
+    </LinearLayout>
+</ScrollView>

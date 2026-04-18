@@ -1,0 +1,7 @@
+com.example.expense_splitter.app-pngs-0 P:\expensesplitter\app\build\generated\res\pngs\debug
+com.example.expense_splitter.app-updated_navigation_xml-1 P:\expensesplitter\app\build\generated\updated_navigation_xml\debug
+com.example.expense_splitter.app-packageDebugResources-2 P:\expensesplitter\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.expense_splitter.app-packageDebugResources-3 P:\expensesplitter\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.expense_splitter.app-debug-4 P:\expensesplitter\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.expense_splitter.app-debug-5 P:\expensesplitter\app\src\debug\res
+com.example.expense_splitter.app-main-6 P:\expensesplitter\app\src\main\res
